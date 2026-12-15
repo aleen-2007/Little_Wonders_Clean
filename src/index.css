@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 @import "tailwindcss";
 
 @theme{
@@ -12,6 +12,3 @@
   --font-header: "Playfair Display", serif;
   --font-body: "Plus Jakarta Sans", sans-serif;
 }
-=======
-@import "tailwindcss";
->>>>>>> origin/besan-pr
